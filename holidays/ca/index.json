@@ -1,1 +1,13 @@
-{"countryCode":"CA","years":{"2026":{"version":1,"file":"ca_2026.json"}}}
+{
+  "countryCode": "CA",
+  "years": {
+    "2026": {
+      "version": 1,
+      "file": "ca_2026.json"
+    },
+    "2027": {
+      "version": 1,
+      "file": "ca_2027.json"
+    }
+  }
+}

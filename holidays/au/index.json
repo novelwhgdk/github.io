@@ -1,1 +1,13 @@
-{"countryCode":"AU","years":{"2026":{"version":1,"file":"au_2026.json"}}}
+{
+  "countryCode": "AU",
+  "years": {
+    "2026": {
+      "version": 1,
+      "file": "au_2026.json"
+    },
+    "2027": {
+      "version": 1,
+      "file": "au_2027.json"
+    }
+  }
+}

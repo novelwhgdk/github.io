@@ -1,1 +1,13 @@
-{"countryCode":"JP","years":{"2026":{"version":1,"file":"jp_2026.json"}}}
+{
+  "countryCode": "JP",
+  "years": {
+    "2026": {
+      "version": 1,
+      "file": "jp_2026.json"
+    },
+    "2027": {
+      "version": 1,
+      "file": "jp_2027.json"
+    }
+  }
+}

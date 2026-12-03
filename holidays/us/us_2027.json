@@ -1,0 +1,78 @@
+{
+  "countryCode": "US",
+  "year": 2027,
+  "holidays": [
+    {
+      "date": "2027-01-01",
+      "name": "New Year's Day",
+      "description": "Federal holiday (OPM observed date)",
+      "order": 0
+    },
+    {
+      "date": "2027-01-18",
+      "name": "Martin Luther King Jr. Day",
+      "description": "Federal holiday (OPM observed date)",
+      "order": 0
+    },
+    {
+      "date": "2027-02-15",
+      "name": "Washington's Birthday",
+      "description": "Federal holiday (OPM observed date)",
+      "order": 0
+    },
+    {
+      "date": "2027-05-31",
+      "name": "Memorial Day",
+      "description": "Federal holiday (OPM observed date)",
+      "order": 0
+    },
+    {
+      "date": "2027-06-18",
+      "name": "Juneteenth",
+      "description": "Observed for Saturday 19 June",
+      "order": 0
+    },
+    {
+      "date": "2027-07-05",
+      "name": "Independence Day",
+      "description": "Observed for Sunday 4 July",
+      "order": 0
+    },
+    {
+      "date": "2027-09-06",
+      "name": "Labor Day",
+      "description": "Federal holiday (OPM observed date)",
+      "order": 0
+    },
+    {
+      "date": "2027-10-11",
+      "name": "Columbus Day",
+      "description": "Federal holiday (OPM observed date)",
+      "order": 0
+    },
+    {
+      "date": "2027-11-11",
+      "name": "Veterans Day",
+      "description": "Federal holiday (OPM observed date)",
+      "order": 0
+    },
+    {
+      "date": "2027-11-25",
+      "name": "Thanksgiving Day",
+      "description": "Federal holiday (OPM observed date)",
+      "order": 0
+    },
+    {
+      "date": "2027-12-24",
+      "name": "Christmas Day",
+      "description": "Observed for Saturday 25 December",
+      "order": 0
+    },
+    {
+      "date": "2027-12-31",
+      "name": "New Year's Day",
+      "description": "Observed for Saturday 1 January 2028",
+      "order": 0
+    }
+  ]
+}
